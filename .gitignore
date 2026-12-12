@@ -1,0 +1,5 @@
+.github/modernize/
+tempCodeRunnerFile.py
+olist.sqlite
+*.sqlite
+*.xlsx
